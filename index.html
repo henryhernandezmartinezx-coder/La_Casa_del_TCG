@@ -127,31 +127,6 @@ section[id]{scroll-margin-top:22px}
  .sidebar,.menu-toggle{display:none!important}
 }
 
-
-/* Cuenta, presencia y votos */
-#tcg-account-tools{position:fixed;z-index:100010;top:14px;right:18px;display:flex;align-items:center;gap:8px}
-#tcg-online-count{display:flex;align-items:center;gap:6px;padding:10px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(13,20,33,.94);color:var(--cream);font-size:.85rem;font-weight:700;box-shadow:0 4px 16px #0005;white-space:nowrap}
-#tcg-online-dot{width:8px;height:8px;border-radius:50%;background:#43d17b;display:inline-block}
-#tcg-account-launch{background:var(--gold);color:#101827;border:0;border-radius:999px;padding:11px 16px;font-weight:800;cursor:pointer;box-shadow:0 4px 16px #0005;max-width:250px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#tcg-account-modal[hidden]{display:none!important}
-#tcg-account-modal{position:fixed;inset:0;z-index:100020;background:rgba(0,0,0,.78);display:flex;align-items:center;justify-content:center;padding:18px}
-#tcg-account-panel{width:min(560px,100%);max-height:90vh;overflow:auto;background:#101827;color:var(--cream);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 20px 70px #0009}
-#tcg-account-panel h2{margin:0 40px 8px 0;color:var(--gold)}
-#tcg-account-panel p{color:var(--muted)}
-#tcg-account-close{float:right;border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:10px;padding:6px 11px;cursor:pointer}
-#tcg-auth-form{display:grid;gap:10px;margin:15px 0}
-#tcg-auth-form input:not([type=checkbox]){width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #536174;background:#0b1220;color:white}
-.tcg-modal-actions{display:flex;gap:10px;flex-wrap:wrap}
-.tcg-modal-actions button,#tcg-save-favorites,#tcg-signout{padding:10px 14px;border:0;border-radius:10px;background:var(--gold);color:#101827;font-weight:800;cursor:pointer}
-#tcg-signout{background:#29364a;color:var(--cream);margin-top:12px}
-#tcg-favorites{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:14px 0}
-#tcg-favorites label{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid #354256;border-radius:10px}
-#tcg-account-status{white-space:pre-wrap;font-size:.94rem;margin-top:12px}
-#tcg-account-email{color:var(--gold);overflow-wrap:anywhere}
-.game-vote-count{position:absolute;z-index:3;right:68px;top:20px;min-width:48px;display:flex;align-items:center;justify-content:center;gap:5px;padding:7px 9px;border-radius:999px;border:1px solid var(--line);background:#101827;color:var(--cream);font-size:.85rem;font-weight:800}
-.game-vote-count span{color:var(--gold)}
-@media(max-width:650px){#tcg-account-tools{top:10px;right:10px;gap:5px}#tcg-online-count{font-size:.72rem;padding:8px 9px}#tcg-account-launch{font-size:.78rem;padding:9px 10px;max-width:145px}.game-vote-count{right:64px;top:22px}}
-
 </style>
 
 <style id="guide-viewer-styles">
@@ -217,27 +192,26 @@ body.guide-open{overflow:hidden}
   </div>
   <div class="games">
    <article class="game" id="magic">
-    <span class="game-vote-count" data-vote-count="magic" title="Votos de este TCG">♥ <span>0</span></span><button class="guide-plus" type="button" data-guide="guias/guia_magic.html" aria-label="Abrir guía de Magic: The Gathering" title="Abrir guía de Magic: The Gathering">+</button><h3>Magic: The Gathering</h3><p>Invoca criaturas, lanza hechizos y administra tus recursos para reducir a cero la vida de tu rival.</p></article>
+    <button class="guide-plus" type="button" data-guide="guias/guia_magic.html" aria-label="Abrir guía de Magic: The Gathering" title="Abrir guía de Magic: The Gathering">+</button><h3>Magic: The Gathering</h3><p>Invoca criaturas, lanza hechizos y administra tus recursos para reducir a cero la vida de tu rival.</p></article>
    <article class="game" id="pokemon">
-    <span class="game-vote-count" data-vote-count="pokemon" title="Votos de este TCG">♥ <span>0</span></span><button class="guide-plus" type="button" data-guide="guias/guia_pokemon.html" aria-label="Abrir guía de Pokémon TCG" title="Abrir guía de Pokémon TCG">+</button><h3>Pokemon TCG</h3><p>Prepara a tus Pokemon, utiliza Energías y Entrenadores, y consigue tus seis cartas de Premio antes que tu rival.</p></article>
+    <button class="guide-plus" type="button" data-guide="guias/guia_pokemon.html" aria-label="Abrir guía de Pokémon TCG" title="Abrir guía de Pokémon TCG">+</button><h3>Pokemon TCG</h3><p>Prepara a tus Pokemon, utiliza Energías y Entrenadores, y consigue tus seis cartas de Premio antes que tu rival.</p></article>
    <article class="game wide" id="yugioh">
-    <span class="game-vote-count" data-vote-count="yugioh" title="Votos de este TCG">♥ <span>0</span></span><button class="guide-plus" type="button" data-guide="guias/guia_yugioh.html" aria-label="Abrir guía de Yu-Gi-Oh! clásico" title="Abrir guía de Yu-Gi-Oh! clásico">+</button>
+    <button class="guide-plus" type="button" data-guide="guias/guia_yugioh.html" aria-label="Abrir guía de Yu-Gi-Oh! clásico" title="Abrir guía de Yu-Gi-Oh! clásico">+</button>
     <h3>Yu-Gi-Oh!</h3><p>¡Es hora del duelo!</p>
     <div class="oldschool"><b>ACLARACIÓN IMPORTANTE</b>Aquí Yu-Gi-Oh! se juega como cuando Yugi era Yugi. ¡Volvemos a la esencia del juego clásico! Queremos disfrutar de los duelos de la vieja escuela, sin complicarnos con todas las mecánicas y limitaciones del Yu-Gi-Oh! moderno.</div>
     
    </article>
    <article class="game" id="onepiece">
-    <span class="game-vote-count" data-vote-count="onepiece" title="Votos de este TCG">♥ <span>0</span></span><button class="guide-plus" type="button" data-guide="guias/guia_one_piece.html" aria-label="Abrir guía de One Piece Card Game" title="Abrir guía de One Piece Card Game">+</button><h3>One Piece Card Game</h3><p>¡Reúne a tu tripulación! Usa DON!! para pagar costes y fortalecer a tu Líder y personajes hasta derrotar al rival.</p></article>
+    <button class="guide-plus" type="button" data-guide="guias/guia_one_piece.html" aria-label="Abrir guía de One Piece Card Game" title="Abrir guía de One Piece Card Game">+</button><h3>One Piece Card Game</h3><p>¡Reúne a tu tripulación! Usa DON!! para pagar costes y fortalecer a tu Líder y personajes hasta derrotar al rival.</p></article>
    <article class="game" id="lorcana">
-    <span class="game-vote-count" data-vote-count="lorcana" title="Votos de este TCG">♥ <span>0</span></span><button class="guide-plus" type="button" data-guide="guias/guia_lorcana.html" aria-label="Abrir guía de Disney Lorcana" title="Abrir guía de Disney Lorcana">+</button><h3>Disney Lorcana</h3><p>Invoca personajes, objetos y acciones del universo Disney para conseguir conocimiento (Lore) y llegar a 20 puntos antes que tu oponente.</p></article>
+    <button class="guide-plus" type="button" data-guide="guias/guia_lorcana.html" aria-label="Abrir guía de Disney Lorcana" title="Abrir guía de Disney Lorcana">+</button><h3>Disney Lorcana</h3><p>Invoca personajes, objetos y acciones del universo Disney para conseguir conocimiento (Lore) y llegar a 20 puntos antes que tu oponente.</p></article>
   </div>
   <div class="other" id="otros">
    <div class="kicker">¡Y eso no es todo!</div>
    <p>También hay espacio para otros juegos:</p>
    <span>Digimon Card Game</span><span>¡Y otros TCG!</span>
    <article class="game" id="digimon">
-    <span class="game-vote-count" data-vote-count="digimon" title="Votos de este TCG">♥ <span>0</span></span><button class="guide-plus" type="button" data-guide="guias/guia_digimon.html" aria-label="Abrir guía de Digimon Card Game" title="Abrir guía de Digimon Card Game">+</button><h3>Digimon Card Game</h3><p>Cría y evoluciona Digimon, administra la memoria y rompe la seguridad del rival para conseguir el ataque final.</p></article>
-<article class="game" id="otros-tcg-vote"><span class="game-vote-count" data-vote-count="otros" title="Votos de otros TCG">♥ <span>0</span></span><h3>Otros TCG</h3><p>Vota por otros juegos de cartas coleccionables de la comunidad.</p></article>
+    <button class="guide-plus" type="button" data-guide="guias/guia_digimon.html" aria-label="Abrir guía de Digimon Card Game" title="Abrir guía de Digimon Card Game">+</button><h3>Digimon Card Game</h3><p>Cría y evoluciona Digimon, administra la memoria y rompe la seguridad del rival para conseguir el ataque final.</p></article>
    <p style="margin-top:12px">No importa cuál sea tu juego favorito: lo importante es compartir la afición, conocer otros jugadores y disfrutar de lo que más nos gusta.</p>
   </div>
  </section>
@@ -304,115 +278,5 @@ targets.forEach(t=>observer.observe(t));
  document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&viewer.getAttribute('aria-hidden')==='false')closeGuide();});
 })();
 </script>
-
-<div id="tcg-account-tools">
- <div id="tcg-online-count" title="Usuarios con sesión conectados ahora"><span id="tcg-online-dot"></span><span id="tcg-online-number">0</span> conectados</div>
- <button id="tcg-account-launch" type="button">Crear cuenta / Entrar</button>
-</div>
-<div id="tcg-account-modal" hidden aria-hidden="true">
- <section id="tcg-account-panel" role="dialog" aria-modal="true" aria-labelledby="tcg-account-heading">
-  <button id="tcg-account-close" type="button" aria-label="Cerrar">✕</button>
-  <h2 id="tcg-account-heading">Tu cuenta de La Casa del TCG</h2>
-  <p id="tcg-auth-intro">Crea una cuenta o inicia sesión para seleccionar tus TCG favoritos. Cada juego seleccionado cuenta como un voto.</p>
-  <form id="tcg-auth-form">
-   <input id="tcg-username" type="text" autocomplete="nickname" placeholder="Nombre de usuario (para crear cuenta)" maxlength="40">
-   <input id="tcg-email" type="email" autocomplete="email" placeholder="Correo electrónico" required>
-   <input id="tcg-password" type="password" autocomplete="current-password" placeholder="Contraseña (mínimo 6 caracteres)" minlength="6" required>
-   <div class="tcg-modal-actions"><button type="button" id="tcg-register">Crear cuenta</button><button type="button" id="tcg-login">Iniciar sesión</button></div>
-  </form>
-  <div id="tcg-user-area" hidden>
-   <p>Sesión iniciada como <strong id="tcg-account-email"></strong></p>
-   <p>Marca o desmarca tus juegos favoritos. Cada juego seleccionado aporta un voto.</p>
-   <div id="tcg-favorites">
-    <label><input type="checkbox" value="magic"> Magic: The Gathering</label>
-    <label><input type="checkbox" value="pokemon"> Pokémon TCG</label>
-    <label><input type="checkbox" value="yugioh"> Yu-Gi-Oh! clásico</label>
-    <label><input type="checkbox" value="onepiece"> One Piece Card Game</label>
-    <label><input type="checkbox" value="lorcana"> Disney Lorcana</label>
-    <label><input type="checkbox" value="digimon"> Digimon Card Game</label>
-    <label><input type="checkbox" value="otros"> Otros TCG</label>
-   </div>
-   <button id="tcg-save-favorites" type="button">Guardar mis favoritos</button>
-   <button id="tcg-signout" type="button">Cerrar sesión</button>
-  </div>
-  <div id="tcg-account-status" role="status" aria-live="polite"></div>
- </section>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script id="tcg-supabase-integration">
-(()=>{
- const URL='https://azbhzdoypbouaefipudk.supabase.co';
- const KEY='sb_publishable_cKMP6wPZo9LWx4JuNx0RFA_9AB8jdAO';
- const modal=document.getElementById('tcg-account-modal'),status=document.getElementById('tcg-account-status');
- const form=document.getElementById('tcg-auth-form'),userArea=document.getElementById('tcg-user-area');
- const username=document.getElementById('tcg-username'),email=document.getElementById('tcg-email'),password=document.getElementById('tcg-password');
- let db=null,user=null,presenceChannel=null;
- const say=m=>status.textContent=m;
- const open=()=>{modal.hidden=false;modal.setAttribute('aria-hidden','false')};
- const close=()=>{modal.hidden=true;modal.setAttribute('aria-hidden','true')};
- document.getElementById('tcg-account-launch').addEventListener('click',open);
- document.getElementById('tcg-account-close').addEventListener('click',close);
- modal.addEventListener('click',e=>{if(e.target===modal)close()});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)close()});
- function countsUpdate(rows){const counts={};(rows||[]).forEach(r=>counts[r.tcg_id]=Number(r.vote_count)||0);document.querySelectorAll('[data-vote-count]').forEach(n=>{const s=n.querySelector('span');if(s)s.textContent=String(counts[n.dataset.voteCount]||0)})}
- async function loadCounts(){if(!db)return;const {data,error}=await db.rpc('get_tcg_vote_counts');if(error){console.error(error);return}countsUpdate(data)}
- function selected(){return [...document.querySelectorAll('#tcg-favorites input:checked')].map(x=>x.value)}
- function setSelected(ids){document.querySelectorAll('#tcg-favorites input').forEach(x=>x.checked=ids.includes(x.value))}
- async function loadVotes(){if(!user)return;const {data,error}=await db.from('tcg_votes').select('tcg_id').eq('user_id',user.id);if(error){say('No se pudieron cargar tus favoritos: '+error.message);return}setSelected((data||[]).map(x=>x.tcg_id))}
- function displayUser(u){
-  user=u||null;form.hidden=!!user;userArea.hidden=!user;
-  document.getElementById('tcg-account-launch').textContent=user?(user.user_metadata?.username||user.email?.split('@')[0]||'Mi cuenta'):'Crear cuenta / Entrar';
-  document.getElementById('tcg-account-email').textContent=user?(user.user_metadata?.username||user.email||'Usuario'):'';
-  document.getElementById('tcg-auth-intro').textContent=user?'Tus favoritos se guardan en tu cuenta.':'Crea una cuenta o inicia sesión para seleccionar tus TCG favoritos.';
-  if(user)loadVotes();else setSelected([]);
-  updatePresence();
- }
- async function updatePresence(){
-  if(!db)return;
-  if(presenceChannel){try{await db.removeChannel(presenceChannel)}catch(e){}presenceChannel=null}
-  const presenceKey=user?.id||('visitante-'+Math.random().toString(36).slice(2));
-  presenceChannel=db.channel('tcg-online-users',{config:{presence:{key:presenceKey}}});
-  presenceChannel.on('presence',{event:'sync'},()=>{
-   const state=presenceChannel.presenceState();const ids=new Set();
-   Object.values(state).flat().forEach(v=>{if(v?.user_id)ids.add(v.user_id)});
-   document.getElementById('tcg-online-number').textContent=String(ids.size);
-  }).subscribe(async s=>{
-   if(s==='SUBSCRIBED'&&user){
-    await presenceChannel.track({user_id:user.id,username:user.user_metadata?.username||user.email?.split('@')[0]||'Usuario',online_at:new Date().toISOString()});
-   }
-  });
- }
- async function register(){
-  if(!username.value.trim()){say('Escribe un nombre de usuario para crear la cuenta.');return}
-  const {data,error}=await db.auth.signUp({email:email.value.trim(),password:password.value,options:{data:{username:username.value.trim()},emailRedirectTo:location.origin+location.pathname}});
-  if(error){say('No se pudo crear la cuenta: '+error.message);return}
-  if(data.session){displayUser(data.user);say('Cuenta creada. Ya puedes guardar tus favoritos.')}
-  else say('Cuenta creada. Revisa tu correo para confirmar la dirección y después inicia sesión.');
- }
- async function login(){const {data,error}=await db.auth.signInWithPassword({email:email.value.trim(),password:password.value});if(error){say('No se pudo iniciar sesión: '+error.message);return}displayUser(data.user);say('Sesión iniciada.')}
- document.getElementById('tcg-register').addEventListener('click',async()=>{if(!email.value||!password.value){say('Escribe tu correo y contraseña.');return}await register()});
- document.getElementById('tcg-login').addEventListener('click',login);
- form.addEventListener('submit',e=>e.preventDefault());
- document.getElementById('tcg-save-favorites').addEventListener('click',async()=>{
-  if(!user)return say('Inicia sesión primero.');
-  const want=new Set(selected()),{data,error}=await db.from('tcg_votes').select('tcg_id').eq('user_id',user.id);
-  if(error)return say('Error al leer favoritos: '+error.message);
-  const have=new Set((data||[]).map(x=>x.tcg_id)),add=[...want].filter(x=>!have.has(x)).map(tcg_id=>({user_id:user.id,tcg_id})),remove=[...have].filter(x=>!want.has(x));
-  if(add.length){const r=await db.from('tcg_votes').insert(add);if(r.error)return say('Error al guardar votos: '+r.error.message)}
-  if(remove.length){const r=await db.from('tcg_votes').delete().eq('user_id',user.id).in('tcg_id',remove);if(r.error)return say('Error al retirar votos: '+r.error.message)}
-  say('¡Tus favoritos se guardaron correctamente!');await loadCounts();
- });
- document.getElementById('tcg-signout').addEventListener('click',async()=>{const {error}=await db.auth.signOut();if(error)return say(error.message);displayUser(null);say('Sesión cerrada.')});
- async function init(){
-  if(!window.supabase?.createClient){say('No se pudo cargar Supabase. Recarga la página.');return}
-  db=window.supabase.createClient(URL,KEY);
-  const {data}=await db.auth.getSession();displayUser(data.session?.user||null);
-  db.auth.onAuthStateChange((_event,session)=>{displayUser(session?.user||null)});
-  await loadCounts();setInterval(loadCounts,30000);
- }
- init();
-})();
-</script>
-
 </body>
 </html>
